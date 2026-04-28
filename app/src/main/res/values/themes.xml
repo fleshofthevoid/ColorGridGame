@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ColorGridGame" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gridAccent</item>
+        <item name="android:statusBarColor">@color/gridBackground</item>
+        <item name="android:navigationBarColor">@color/gridBackground</item>
+    </style>
+
+    <style name="Theme.ColorGridGame" parent="Base.Theme.ColorGridGame" />
+</resources>

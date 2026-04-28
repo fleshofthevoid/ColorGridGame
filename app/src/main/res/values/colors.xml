@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gridBackground">#14213D</color>
+    <color name="gridCard">#20345C</color>
+    <color name="gridAccent">#FCA311</color>
+    <color name="gridMuted">#D5E1F0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
